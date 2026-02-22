@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About – Karthick</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --primary: #facc15;
+      --dark: #111111;
+      --light: #ffffff;
+      --gray: #cccccc;
+      --lightgray: gray;
+      --transition: all 0.3s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden">
+  <header class="fixed inset-x-0 top-0 py-6 px-8 w-full flex justify-end items-center z-50 bg-gray-900/70 backdrop-blur-sm">
+    <button
+      class="menu-toggle md:hidden flex flex-col justify-between w-7 h-5 gap-1 bg-transparent border-none cursor-pointer z-50"
+      aria-label="toggle menu" id="menu-toggle"
+    >
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+    </button>
+
+    <nav
+      id="nav"
+      class="fixed top-7 right-[-100%] h-fit w-64 bg-gray-900 flex justify-center items-center z-40 transition-all duration-400 [&.active]:right-8 md:static md:right-0 md:w-auto md:bg-transparent md:flex md:items-center md:justify-end md:gap-12">
+      <ul class="flex flex-col md:flex-row gap-12" id="nav-list">
+        <li>
+          <a href="index.html" class="text-white hover:text-[var(--primary)] transition">Home</a
+          >
+        </li>
+        <li>
+          <a href="about.html" class="text-[var(--primary)] hover:text-[var(--primary)] transition">About</a>
+        </li>
+        <li>
+          <a href="contact.html" class="text-white hover:text-[var(--primary)] transition">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pt-24">
+  <section class="font-['Playfair_Display'] py-16 sm:py-20 px-4 sm:px-6 md:px-16 text-white">
+    <h1 class="text-3xl sm:text-4xl md:text-6xl text-center">
+      About <span class="text-[var(--primary)]">Me</span>
+    </h1>
+    <div class="mt-12 flex flex-col lg:flex-row items-center gap-12">
+      <div class="w-full sm:w-3/4 md:w-1/2 lg:w-2/5 flex justify-center">
+        <img
+          src="./assets/images/karthick.jpg"
+          alt="Profile"
+          class="w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-full 
+                 h-auto object-cover rounded-2xl shadow-xl"
+        />
+      </div>
+      <div class="w-full lg:w-3/5 text-left leading-7 tracking-wide">
+        <p class="text-base sm:text-lg">
+          I am a dedicated Full Stack Developer with strong expertise in web
+          development, backend systems, and scalable application architecture.
+          I specialize in building robust backend solutions using Python and
+          Node.js, along with developing responsive and user-friendly web
+          interfaces.
+        </p>
+
+        
+        <div class="my-6 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm sm:text-base">
+          <div><strong>Birthday:</strong> Jan 2003</div>
+          <div><strong>CallPhone:</strong> +91 8190948208</div>
+          <div><strong>Location:</strong> Namakkal, TN</div>
+          <div><strong>Nationality:</strong> Indian</div>
+          <div><strong>Experience:</strong> 1+ Years</div>
+          <div>
+            <strong>Email:</strong>
+            <a href="mailto:karthielangovan2003@gmail.com"
+              class="text-[var(--primary)] hover:text-white">
+              karthielangovan2003@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <button
+          class="mt-4 bg-[var(--primary)] text-gray-900 px-6 py-2 rounded-lg 
+                 hover:bg-white transition duration-300 w-full sm:w-auto">
+          Download CV
+        </button>
+      </div>
+    </div>
+
+    <section class="mt-24 text-center">
+      <h2 class="text-2xl sm:text-3xl font-bold text-[var(--primary)]">My Resume</h2>
+
+      <div class="mt-6 flex justify-center gap-4 flex-wrap">
+        <button class="tab-btn bg-[var(--primary)] text-gray-900 px-4 py-2 rounded-lg hover:bg-white transition active" data-tab="experience">
+          Experience
+        </button>
+        <button class="tab-btn bg-[var(--primary)] text-gray-900 px-4 py-2 rounded-lg hover:bg-white transition" data-tab="education">
+          Education
+        </button>
+      </div>
+
+      <div class="mt-10 flex flex-col sm:flex-row  flex-wrap justify-center gap-6">
+        <div id="experience" class="resume-container flex flex-col md:w-full md:text-sm sm:flex-row gap-6">
+          <div class="bg-gray-800 p-6 w-full sm:w-80 rounded-lg shadow-lg">
+            Python Developer Intern
+            <span class="block mt-2 text-gray-900 bg-[var(--primary)] px-2 py-1 rounded">
+              July 2025 – Nov 2025
+            </span>
+          </div>
+
+          <div class="bg-gray-800 p-6 w-full sm:w-80 rounded-lg shadow-lg">
+            Full Stack AI Developer Intern
+            <span class="block mt-2 text-gray-900 bg-[var(--primary)] px-2 py-1 rounded">
+              Nov 2025 – Feb 2025
+            </span>
+          </div>
+
+          <div class="bg-gray-800 p-6 w-full sm:w-80 rounded-lg shadow-lg">
+            Full Stack Developer Intern
+            <span class="block mt-2 text-gray-900 bg-[var(--primary)] px-2 py-1 rounded">
+              Feb 2025 – Now
+            </span>
+          </div>
+        </div>
+
+        <div id="education" 
+     class="resume-container hidden flex flex-col md:w-full md:text-sm sm:flex-row gap-6">
+          <div class="bg-gray-800 p-6 w-full sm:w-80 rounded-lg shadow-lg">
+            B.Tech 
+            <span class="block mt-2 bg-[var(--primary)] text-gray-900 px-2 py-1 rounded">
+              2020–2024
+            </span>
+          </div>
+
+          <div class="bg-gray-800 p-6 w-full sm:w-80 rounded-lg shadow-lg">
+            Higher Secondary
+            <span class="block mt-2 bg-[var(--primary)] text-gray-900 px-2 py-1 rounded">
+              2019–2020
+            </span>
+          </div>
+
+          <div class="bg-gray-800 p-6 w-full sm:w-80 rounded-lg shadow-lg">
+            School
+            <span class="block mt-2 bg-[var(--primary)] text-gray-900 px-2 py-1 rounded">
+              2017–2018
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dots mt-6 flex justify-center gap-2">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <section class="mt-20 flex flex-col md:flex-row justify-center gap-12 p-10 bg-gray-800 rounded-xl text-center">
+      <div>
+        <div class="text-3xl mb-2">💼</div>
+        <h3 class="text-[var(--primary)] text-3xl">1+</h3>
+        <p>Years Experience</p>
+      </div>
+      <div>
+        <div class="text-3xl mb-2">👍</div>
+        <h3 class="text-[var(--primary)] text-3xl">10+</h3>
+        <p>Done Projects</p>
+      </div>
+      <div>
+        <div class="text-3xl mb-2">❤️</div>
+        <h3 class="text-[var(--primary)] text-3xl">20+</h3>
+        <p>Happy Customers</p>
+      </div>
+    </section>
+
+<section class="mt-20 max-w-3xl mx-auto">
+  <h2 class="text-2xl text-white mb-8 text-center">My Skills</h2>
+
+  <div class="mb-6">
+    <div class="flex justify-between mb-2">
+      <span>HTML</span>
+      <span>90%</span>
+    </div>
+    <div class="bg-gray-700 h-2 rounded">
+      <div class="progress-bar bg-[var(--primary)] h-full rounded transition-all duration-1500"
+           data-width="90%"></div>
+    </div>
+  </div>
+
+  <div class="mb-6">
+    <div class="flex justify-between mb-2">
+      <span>CSS</span>
+      <span>80%</span>
+    </div>
+    <div class="bg-gray-700 h-2 rounded">
+      <div class="progress-bar bg-[var(--primary)] h-full rounded transition-all duration-1500"
+           data-width="80%"></div>
+    </div>
+  </div>
+  <div class="mb-6">
+    <div class="flex justify-between mb-2">
+      <span>JavaScript</span>
+      <span>75%</span>
+    </div>
+    <div class="bg-gray-700 h-2 rounded">
+      <div class="progress-bar bg-[var(--primary)] h-full rounded transition-all duration-1500"
+           data-width="75%"></div>
+    </div>
+  </div>
+</section>
+
+  </section>
+</main>
+  <script src="js/main.js"></script>
+</body>
+</html>

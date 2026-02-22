@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Karthick | Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- root variables are defined once; color utilities use arbitrary values -->
+  <style>
+    :root {
+      --primary: #facc15;
+      --dark: #111111;
+      --light: #ffffff;
+      --gray: #cccccc;
+      --lightgray: gray;
+      --transition: all 0.3s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden font-['Open_Sans']">
+
+  <header class="fixed inset-x-0 top-0 py-5 px-4 sm:px-8 
+                 flex justify-between items-center 
+                 z-50 bg-gray-900/80 backdrop-blur-md">
+
+    <h2 class="text-xl font-bold text-[var(--primary)] hidden sm:block">
+      Karthick
+    </h2>
+
+    <button
+      class="menu-toggle md:hidden flex flex-col justify-between w-7 h-5 gap-1 bg-transparent border-none cursor-pointer z-50"
+      id="menu-toggle">
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+    </button>
+
+    <nav id="nav"
+      class="fixed top-7 right-[-100%] h-fit w-64 bg-gray-900 flex justify-center items-center z-40 transition-all duration-400 [&.active]:right-8 md:static md:right-0 md:w-auto md:bg-transparent md:flex md:items-center md:gap-8">
+
+      <ul class="flex flex-col md:flex-row gap-8 text-center md:text-left p-8 md:p-0">
+        <li><a href="#" class="text-[var(--primary)] hover:text-[var(--primary)] transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-[var(--primary)] transition">About</a></li>
+        <li><a href="contact.html" class="hover:text-[var(--primary)] transition">Contact</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <main>
+    <section
+      class="min-h-screen flex flex-col justify-center items-center 
+             px-4 sm:px-8 text-center relative pt-32">
+
+      <div class="max-w-4xl">
+
+        <h1
+          class="text-3xl sm:text-5xl md:text-6xl lg:text-7xl 
+                 font-light font-['Playfair_Display'] leading-tight">
+          Hi! I'm
+          <span class="text-[var(--primary)] font-bold">Karthick</span>
+        </h1>
+
+        <p class="mt-6 sm:mt-8 text-gray-300 
+                  text-base sm:text-lg md:text-xl 
+                  max-w-2xl mx-auto">
+          I'm a Python Developer & UI/UX Enthusiast building scalable web
+          applications and modern interfaces.
+        </p>
+
+        <a href="./about.html"
+          class="inline-block mt-8 px-6 sm:px-8 py-3 
+                 bg-[var(--primary)] text-gray-900 
+                 font-bold font-['Playfair_Display'] 
+                 rounded-lg transition duration-300 
+                 transform hover:-translate-y-1 hover:shadow-lg">
+          More About Me
+        </a>
+
+      </div>
+      <div
+        class="mt-16 w-full max-w-6xl 
+               flex flex-col md:flex-row 
+               justify-between items-center 
+               gap-8 text-sm text-gray-300">
+
+        <div class="text-center md:text-left space-y-2">
+          <p class="text-white font-semibold">Let's work together</p>
+          <a href="mailto:yourmail@gmail.com"
+            class="text-[var(--primary)] block break-all">
+            yourmail@gmail.com
+          </a>
+          <p>+91 98765 43210</p>
+        </div>
+
+        <div class="flex gap-6 text-lg">
+          <a href="#" class="hover:text-[var(--primary)] transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-[var(--primary)] transition"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="hover:text-[var(--primary)] transition"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="hover:text-[var(--primary)] transition"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

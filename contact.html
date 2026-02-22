@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact – Karthick</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <!-- root vars for dynamic colours only -->
+  <style>
+    :root {
+      --primary: #facc15;
+      --dark: #111111;
+      --light: #ffffff;
+      --gray: #cccccc;
+      --lightgray: gray;
+      --transition: all 0.3s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white overflow-x-hidden font-['Open_Sans']">
+  <header class="fixed inset-x-0 top-0 py-5 px-4 sm:px-8 
+                 flex justify-between items-center 
+                 z-50 bg-gray-900/80 backdrop-blur-md">
+
+    <h2 class="text-xl font-bold text-[var(--primary)] hidden sm:block">
+      Karthick
+    </h2>
+
+    <button
+      class="menu-toggle md:hidden flex flex-col justify-between w-7 h-5 gap-1 z-50"
+      id="menu-toggle">
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+      <span class="block h-1 w-full bg-white transition-all duration-300"></span>
+    </button>
+
+    <nav id="nav" class="fixed top-7 right-[-100%] h-fit w-64 bg-gray-900 flex justify-center items-center z-40 transition-all duration-400 [&.active]:right-8 md:static md:right-0 md:w-auto md:bg-transparent md:flex md:items-center md:gap-8">
+      <ul class="flex flex-col md:flex-row gap-8 p-8 md:p-0 text-center">
+        <li><a href="index.html" class="hover:text-[var(--primary)] transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-[var(--primary)] transition">About</a></li>
+        <li><a href="contact.html" class="text-[var(--primary)]">Contact</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <section class="pt-32 pb-20 px-4 sm:px-8">
+    <div class="max-w-6xl mx-auto">
+
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-['Playfair_Display']">
+          Get <span class="text-[var(--primary)]">In Touch</span>
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+
+        <div class="bg-gray-800 p-8 text-center rounded-xl relative">
+          <div class="w-14 h-14 bg-[var(--primary)] rounded-full 
+                      flex items-center justify-center 
+                      text-gray-900 text-xl 
+                      mx-auto -mt-14 shadow-lg">
+            <i class="fas fa-phone"></i>
+          </div>
+          <a href="tel:+918190948208" 
+             class="mt-6 block break-all text-gray-300">
+            +91 81909 48208
+          </a>
+        </div>
+
+        <div class="bg-gray-800 p-8 text-center rounded-xl relative">
+          <div class="w-14 h-14 bg-[var(--primary)] rounded-full 
+                      flex items-center justify-center 
+                      text-gray-900 text-xl 
+                      mx-auto -mt-14 shadow-lg">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <a href="mailto:karthielangovan2003@mail.com" 
+             class="mt-6 block break-all text-gray-300">
+            karthielangovan2003@mail.com
+          </a>
+        </div>
+
+        <div class="bg-gray-800 p-8 text-center rounded-xl relative">
+          <div class="w-14 h-14 bg-[var(--primary)] rounded-full 
+                      flex items-center justify-center 
+                      text-gray-900 text-xl 
+                      mx-auto -mt-14 shadow-lg">
+            <i class="fas fa-location-dot"></i>
+          </div>
+          <p class="mt-6 text-gray-300">Chennai, TN</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col lg:flex-row gap-12">
+        <div class="flex-1">
+          <h3 class="text-2xl font-['Playfair_Display'] mb-4">
+            Send Me An Email
+          </h3>
+
+          <p class="text-gray-300 mb-4">
+            Feel free to get in touch with me.
+          </p>
+
+          <p class="text-gray-400 mb-6">
+            I am always open to discussing new projects or creative ideas.
+          </p>
+
+          <h4 class="mb-3 font-semibold">Follow Me</h4>
+
+          <div class="flex gap-4">
+            <a href="#" class="w-10 h-10 bg-gray-800 flex items-center justify-center rounded-lg transition hover:bg-[var(--primary)] hover:text-gray-900">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-10 h-10 bg-gray-800 flex items-center justify-center rounded-lg transition hover:bg-[var(--primary)] hover:text-gray-900">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="w-10 h-10 bg-gray-800 flex items-center justify-center rounded-lg transition hover:bg-[var(--primary)] hover:text-gray-900">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="w-10 h-10 bg-gray-800 flex items-center justify-center rounded-lg transition hover:bg-[var(--primary)] hover:text-gray-900">
+              <i class="fab fa-behance"></i>
+            </a>
+          </div>
+        </div>
+
+        <form class="flex-1 space-y-4">
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input type="text" placeholder="Your Name" required
+              class="bg-gray-800 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--primary)] w-full" />
+
+            <input type="text" placeholder="Subject" required
+              class="bg-gray-800 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--primary)] w-full" />
+          </div>
+
+          <input type="email" placeholder="Your Email" required
+            class="bg-gray-800 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--primary)] w-full" />
+
+          <textarea rows="6" placeholder="Your Message" required
+            class="bg-gray-800 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--primary)] w-full"></textarea>
+
+          <button type="submit"
+            class="bg-[var(--primary)] text-gray-900 px-8 py-3 rounded-lg font-semibold 
+                   transition hover:bg-white hover:shadow-lg w-full sm:w-auto">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </section>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
